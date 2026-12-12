@@ -5,25 +5,33 @@ Final-year Computer Science student specialising in **AI/ML**, at Ramrao Adik In
 I’m interested in machine learning, data science and finance, and in how these fields connect. I enjoy reading research and then building things myself to understand them properly, since implementing an idea is usually where I learn the most. Most of my projects start this way: reading about a problem, then working through it in code.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peeyush-hota-00352328b/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:peeyushpriyadarshan@gmail.com)
 
 ---
 
-## Projects
+## Education
 
-### PRANA: Organ Allocation Platform for India
-A web platform for organ allocation and transplant coordination in India, modelled on the US UNOS system. Hospitals register donors and recipients, and the platform runs rule-based liver match runs (blood-group compatibility, geographic priority, MELD-Na ranking), with an admin side for oversight and audit logs. Built with collaborator. *In progress.*
+**Ramrao Adik Institute of Technology** (DY Patil University), Navi Mumbai
+B.Tech. Computer Science & Engineering (AI/ML) · Expected 2027 · CGPA 8.37 / 10 (up to Semester 7)
+
+---
+
+## Projects & Research
+
+### PRANA: Platform for Regulated Allocation of National Allografts
+An India-focused platform for transparent, policy-driven organ allocation and transport coordination. It covers donor and recipient registries, compatibility and urgency matching, transport and logistics feasibility, auditability and reporting, using a rule-based, explainable allocation framework with role-based access control and audit logging. Built with a collaborator. *Research paper in drafting.*
 
 `Python` `Django REST Framework` `React` `PostgreSQL`
 
 [Repo](https://github.com/PRANA-Organ-Transplant-System/PRANA)
 
-### AMRIT: Liver Transplant Mortality Risk Prediction
-A machine learning model that predicts 90-day survival for liver transplant candidates from lab biomarker trends (bilirubin, creatinine, INR, sodium, albumin) and MELD scores. *In progress.*
+### AMRIT: AI-based Mortality Risk Inference for Transplantation
+A machine learning model that predicts 90-day pre-transplant survival for liver patients from time-series lab data, producing a survivability score for ranking patients. It uses static, trend, peak-change and MELD-based features across different disease trajectories. Being evaluated and validated with the Dean of Medicine at D Y Patil School of Medicine and other liver specialists. *Research paper in drafting.*
 
-`Python` `Machine Learning`
+`Python` `PyTorch` `NumPy` `Pandas`
 
-### Rubik's Cube Solver with Q-Learning
-A reinforcement learning agent that learns to solve a 2×2 Rubik's cube using tabular Q-learning, with no neural networks.
+### Tabular Q-Learning Solver for a 2×2 Rubik's Cube
+A reinforcement learning solver using tabular Q-learning, with no neural networks: a custom cube environment, a training pipeline, and a saved Q-table for evaluation.
 
 `Python` `Reinforcement Learning`
 
@@ -36,19 +44,28 @@ My solutions to Project Euler's maths and programming problems, added regularly.
 
 ---
 
+## Courses & Certifications
+
+- **IBM Data Engineering Professional Certificate**, IBM
+- **Introduction to SQL**, IBM
+- **Machine Learning Specialization**, DeepLearning.AI & Stanford Online
+- **Deep Learning Specialization**, DeepLearning.AI
+
+---
+
 ## Tech
 
-**Languages:** Python, SQL, C++ (Learning)
+**Languages:** Python, SQL, C++ (learning)
 
-**ML & Data:** scikit-learn, pandas, NumPy, PyTorch
+**ML & Data:** PyTorch, scikit-learn, NumPy, Pandas, Matplotlib
 
-**Web:** Django REST Framework, PostgreSQL
+**Web & APIs:** Django, Django REST Framework, FastAPI, REST APIs, PostgreSQL
 
 **Tools:** Git, GitHub, MLflow, DVC
 
 ---
 
-## Interests
+## Leadership & Activities
 
-Machine Learning · Data Science · Finance
-
+**National Service Scheme (NSS)**, Unit Leader
+Led the unit's community service: tree plantation drives, pond clean-ups and the UDAAN fundraiser marathon, and taught underprivileged children and children at an orphanage.
