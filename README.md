@@ -7,14 +7,10 @@ I’m interested in machine learning, data science and finance, and in how these
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peeyush-hota-00352328b/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:peeyushpriyadarshan@gmail.com)
 
----
-
 ## Education
 
 **Ramrao Adik Institute of Technology** (DY Patil University), Navi Mumbai
 B.Tech. Computer Science & Engineering (AI/ML) · Expected 2027 · CGPA 8.37 / 10 (up to Semester 7)
-
----
 
 ## Projects & Research
 
@@ -42,16 +38,12 @@ My solutions to Project Euler's maths and programming problems, added regularly.
 
 [Repo](https://github.com/peeyushwastaken/project_euler)
 
----
-
 ## Courses & Certifications
 
 - **IBM Data Engineering Professional Certificate**, IBM
 - **Introduction to SQL**, IBM
 - **Machine Learning Specialization**, DeepLearning.AI & Stanford Online
 - **Deep Learning Specialization**, DeepLearning.AI
-
----
 
 ## Tech
 
@@ -62,8 +54,6 @@ My solutions to Project Euler's maths and programming problems, added regularly.
 **Web & APIs:** Django, Django REST Framework, FastAPI, REST APIs, PostgreSQL
 
 **Tools:** Git, GitHub, MLflow, DVC
-
----
 
 ## Leadership & Activities
 
