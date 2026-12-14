@@ -26,10 +26,12 @@ A machine learning model that predicts 90-day pre-transplant survival for liver 
 
 `Python` `PyTorch` `NumPy` `Pandas`
 
-### Tabular Q-Learning Solver for a 2×2 Rubik's Cube
-A reinforcement learning solver using tabular Q-learning, with no neural networks: a custom cube environment, a training pipeline, and a saved Q-table for evaluation.
+### 2×2 Rubik's Cube Solver with Tabular Q-Learning
+A reinforcement learning agent that learns to solve a 2×2 Rubik's cube using tabular Q-learning, with no neural networks and no built-in solving algorithm. It runs on a custom 24-sticker cube simulator, checked against move, inverse and breadth-first-search tests, and is trained for 50 million episodes with ε-greedy exploration and curriculum learning on progressively longer scrambles. Although it only trained on scrambles of up to 7 moves, it solves over 99.5% of unseen 10–20-move scrambles.
 
-`Python` `Reinforcement Learning`
+`Python` `Reinforcement Learning` `Q-Learning`
+
+[Repo](https://github.com/peeyushwastaken/2x2_cube_solver)
 
 ### Project Euler
 My solutions to Project Euler's maths and programming problems, added regularly.
