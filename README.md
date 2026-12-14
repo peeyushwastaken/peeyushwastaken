@@ -40,8 +40,8 @@ My solutions to Project Euler's maths and programming problems, added regularly.
 
 ## Courses & Certifications
 
-- **IBM Data Engineering Professional Certificate**, IBM
 - **Introduction to SQL**, IBM
+- **IBM Data Engineering Professional Certificate**, IBM
 - **Machine Learning Specialization**, DeepLearning.AI & Stanford Online
 - **Deep Learning Specialization**, DeepLearning.AI
 
